@@ -1,94 +1,91 @@
-# 📈 Stock Price Prediction Using Machine Learning
-## 🚀 Live Demo
+# 📈 Stock Price Prediction
 
-🔗 [Try StockAI Predictor](https://stock-price-prediction-73j2v6tquwdzrgn5uxtxdq.streamlit.app/)
+<div align="center">
 
-A machine learning project that predicts the next-day closing price of a stock using historical stock market data.
+### Predict. Analyze. Explore.
 
-## 🚀 Project Overview
+A machine learning application that analyzes historical stock market data and predicts stock closing prices using Python.
 
-This project uses historical TCS stock data and machine learning techniques to predict the next day's closing price.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-9D65FF?style=for-the-badge)
 
-The project includes:
+[🚀 Live Demo](https://stock-price-prediction-73j2v6tquwdzrgn5uxtxdx.streamlit.app/)
 
-- Data collection using Yahoo Finance
-- Data preprocessing
-- Feature engineering
-- Linear Regression
-- Random Forest comparison
-- Model evaluation
-- Model saving using Joblib
-- Interactive Streamlit dashboard
+</div>
 
-## 🛠️ Technologies Used
+---
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- YFinance
-- Joblib
-- Streamlit
+## ◈ Overview
 
-## 🧠 Machine Learning Features
+Stock Price Prediction is a machine learning project designed to analyze historical stock market data and estimate future closing prices.
 
-The model uses:
+The application uses Linear Regression and historical price-based features to explore patterns in stock movements.
 
-1. Previous Closing Price
-2. 7-Day Moving Average
-3. 21-Day Moving Average
-4. Trading Volume
+## ◈ Features
 
-### Target
+- Historical stock data analysis.
+- Moving average calculations.
+- Machine learning-based price prediction.
+- Interactive Streamlit interface.
+- Model performance evaluation.
 
-The target variable is the **next day's closing price**.
+## ◈ Technology Stack
 
-## 🤖 Models Tested
+| Technology | Purpose |
+|---|---|
+| Python | Programming |
+| Pandas | Data processing |
+| NumPy | Numerical operations |
+| Scikit-learn | Machine learning |
+| Streamlit | Web application |
 
-### Linear Regression
+## ◈ Machine Learning Approach
 
-MAE: 51.19  
-RMSE: 69.61  
-R² Score: 0.9903
+**Algorithm:** Linear Regression
 
-### Random Forest
+**Input Features:**
+- Previous Close
+- 7-day Moving Average
+- 21-day Moving Average
 
-MAE: 107.57  
-RMSE: 154.10  
-R² Score: 0.9525
+**Target:** Next-day closing price.
 
-Based on the evaluation results, **Linear Regression** was selected as the final model.
+## ◈ Model Evaluation
 
-> Note: R² score is a statistical evaluation metric and should not be interpreted as prediction accuracy.
+The model was evaluated using:
 
-## 📊 Dashboard
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- R² Score
 
-The Streamlit dashboard provides:
+*Actual performance metrics should be added here after confirming the final model run.*
 
-- Historical stock price visualization
-- Current closing price
-- Predicted next-day closing price
-- Predicted price change
-- Actual vs predicted price graph
-- Model performance metrics
+## ◈ Run Locally
 
-## 📁 Project Structure
+```bash
+git clone https://github.com/nehhhaa/Stock-Price-Prediction.git
 
-```text
-Stock_Price_Prediction/
-│
-├── data/
-│   └── tcs_stock_data.csv
-│
-├── models/
-│   ├── linear_regression.pkl
-│   └── model_info.pkl
-│
-├── app.py
-├── train_model.py
-├── download_data.py
-├── explore_data.py
-├── requirements.txt
-├── README.md
-└── .gitignore
+cd Stock-Price-Prediction
+
+pip install -r requirements.txt
+
+streamlit run app.py
+```
+
+## ◈ Live Application
+
+Explore the deployed application:
+
+[Open Stock Price Prediction](https://stock-price-prediction-73j2v6tquwdzrgn5uxtxdx.streamlit.app/)
+
+---
+
+<div align="center">
+
+**Built by Neha V Jadhav**
+
+*Building Beyond Code.*
+
+</div>
